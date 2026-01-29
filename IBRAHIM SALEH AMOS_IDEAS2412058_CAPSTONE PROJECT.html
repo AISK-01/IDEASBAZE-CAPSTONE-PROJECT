@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AR EVERGREENWORLD AGROTEC - Innovative Agro Solutions</title>
+    <meta name="description" content="Professional agro-technology solutions for sustainable farming and agricultural development. Discover our innovative approach to modern agriculture.">
+    <meta name="keywords" content="agro technology, sustainable farming, agricultural solutions, farm management, agro business">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#2d5a27",
+                        secondary: "#4a7c3a",
+                        accent: "#f5a623",
+                        light: "#f8f9fa",
+                        dark: "#1a3c14"
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                        'heading': ['Montserrat', 'system-ui', '-apple-system', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(45, 90, 39, 0.9) 0%, rgba(74, 124, 58, 0.85) 100%);
+        }
+        .section-divider {
+            border-bottom: 3px solid #4a7c3a;
+            width: 80px;
+            margin: 0 auto;
+        }
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-700 bg-light">
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+                        <i class="fas fa-leaf text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <h1 class="font-heading font-bold text-xl text-primary">AR EVERGREENWORLD</h1>
+                        <p class="text-xs text-secondary">AGROTEC SOLUTIONS</p>
+                    </div>
+                </div>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="javascript:void(0)" onclick="scrollToSection('home')" class="font-medium text-gray-700 hover:text-primary transition-colors">Home</a>
+                    <a href="javascript:void(0)" onclick="scrollToSection('about')" class="font-medium text-gray-700 hover:text-primary transition-colors">Business Profile</a>
+                    <a href="javascript:void(0)" onclick="scrollToSection('services')" class="font-medium text-gray-700 hover:text-primary transition-colors">Services</a>
+                    <a href="javascript:void(0)" onclick="scrollToSection('technology')" class="font-medium text-gray-700 hover:text-primary transition-colors">Technology</a>
+                    <a href="javascript:void(0)" onclick="scrollToSection('contact')" class="font-medium text-gray-700 hover:text-primary transition-colors">Contact</a>
+                </div>
+                
+                <button class="md:hidden text-gray-700" onclick="toggleMobileMenu()">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="hidden md:hidden mt-4 space-y-4 border-t pt-4">
+                <a href="javascript:void(0)" onclick="scrollToSection('home')" class="block font-medium text-gray-700 hover:text-primary">Home</a>
+                <a href="javascript:void(0)" onclick="scrollToSection('about')" class="block font-medium text-gray-700 hover:text-primary">Business Profile</a>
+                <a href="javascript:void(0)" onclick="scrollToSection('services')" class="block font-medium text-gray-700 hover:text-primary">Services</a>
+                <a href="javascript:void(0)" onclick="scrollToSection('technology')" class="block font-medium text-gray-700 hover:text-primary">Technology</a>
+                <a href="javascript:void(0)" onclick="scrollToSection('contact')" class="block font-medium text-gray-700 hover:text-primary">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative">
+        <div class="hero-gradient">
+            <div class="container mx-auto px-4 py-20 md:py-32">
+                <div class="max-w-3xl mx-auto text-center text-white">
+                    <h2 class="font-heading font-bold text-4xl md:text-5xl mb-6">Innovative Agro-Technology Solutions</h2>
+                    <p class="text-xl mb-8 opacity-90">Transforming agriculture through sustainable practices and cutting-edge technology</p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                        <button onclick="scrollToSection('services')" class="bg-accent text-white font-medium px-8 py-3 rounded-lg hover:bg-yellow-600 transition-colors">
+                            Explore Services
+                        </button>
+                        <button onclick="scrollToSection('contact')" class="bg-transparent border-2 border-white text-white font-medium px-8 py-3 rounded-lg hover:bg-white hover:text-primary transition-colors">
+                            Contact Us
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="absolute bottom-0 left-0 right-0">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none" class="w-full h-12">
+                <path d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z" opacity=".25" fill="#f8f9fa"></path>
+                <path d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z" opacity=".5" fill="#f8f9fa"></path>
+                <path d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z" fill="#f8f9fa"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Executive Summary -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="font-heading font-bold text-3xl md:text-4xl text-primary mb-4">Executive Summary</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-light rounded-2xl p-8 card-hover">
+                    <p class="text-lg leading-relaxed mb-6">
+                        AR EVERGREENWORLD AGROTEC represents a comprehensive agro-technology platform designed to revolutionize modern agriculture. Our interactive website serves as both a business showcase and a functional tool for stakeholders, investors, and agricultural partners.
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
+                        <div class="text-center p-6 bg-white rounded-xl">
+                            <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i class="fas fa-chart-line text-white text-2xl"></i>
+                            </div>
+                            <h3 class="font-heading font-semibold text-xl mb-2">Business Growth</h3>
+                            <p class="text-gray-600">Sustainable agricultural development with measurable KPIs</p>
+                        </div>
+                        <div class="text-center p-6 bg-white rounded-xl">
+                            <div class="w-16 h-16 bg-secondary rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i class="fas fa-cogs text-white text-2xl"></i>
+                            </div>
+                            <h3 class="font-heading font-semibold text-xl mb-2">Technology Integration</h3>
+                            <p class="text-gray-600">Modern tech stack for optimal performance and scalability</p>
+                        </div>
+                        <div class="text-center p-6 bg-white rounded-xl">
+                            <div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i class="fas fa-users text-white text-2xl"></i>
+                            </div>
+                            <h3 class="font-heading font-semibold text-xl mb-2">Stakeholder Engagement</h3>
+                            <p class="text-gray-600">Investor-friendly platform with clear communication channels</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Profile -->
+    <section id="about" class="py-16 bg-light">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="font-heading font-bold text-3xl md:text-4xl text-primary mb-4">Business Profile</h2>
+                <div class="section-divider"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto mt-4">CAC-aligned corporate structure with clear operational frameworks</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img 
+                        src="https://picsum.photos/600/400?random=3" 
+                        alt="Modern agricultural facility with greenhouses and technology integration" 
+                        class="w-full rounded-2xl shadow-lg"
+                        loading="lazy"
+                    />
+                </div>
+                <div>
+                    <h3 class="font-heading font-semibold text-2xl mb-6 text-dark">Corporate Structure & Compliance</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 w-12 h-12 bg-primary bg-opacity-10 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-building text-primary text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-semibold text-lg mb-2">Legal Entity</h4>
+                                <p class="text-gray-600">Fully registered agro-technology company with CAC compliance and proper licensing</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 w-12 h-12 bg-secondary bg-opacity-10 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-balance-scale text-secondary text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-semibold text-lg mb-2">Regulatory Compliance</h4>
+                                <p class="text-gray-600">Adherence to agricultural regulations, environmental standards, and business laws</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 w-12 h-12 bg-accent bg-opacity-10 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-handshake text-accent text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-semibold text-lg mb-2">Partnership Framework</h4>
+                                <p class="text-gray-600">Strategic alliances with agricultural institutions, technology providers, and distribution networks</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="font-heading font-bold text-3xl md:text-4xl text-primary mb-4">Our Agro Services</h2>
+                <div class="section-divider"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto mt-4">Comprehensive agricultural solutions tailored for modern farming needs</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-light rounded-xl p-8 card-hover">
+                    <div class="w-14 h-14 bg-primary rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-seedling text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-heading font-semibold text-xl mb-4">Crop Management</h3>
+                    <p class="text-gray-600 mb-6">Advanced crop monitoring, soil analysis, and yield optimization techniques</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-secondary mr-2"></i>
+                            <span>Precision farming solutions</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-secondary mr-2"></i>
+                            <span>Irrigation management systems</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-secondary mr-2"></i>
+                            <span>Pest control strategies</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-light rounded-xl p-8 card-hover">
+                    <div class="w-14 h-14 bg-secondary rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-tractor text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-heading font-semibold text-xl mb-4">Farm Technology</h3>
+                    <p class="text-gray-600 mb-6">Modern agricultural equipment and automation solutions</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-secondary mr-2"></i>
+                            <span>Smart farming equipment</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-secondary mr-2"></i>
+                            <span>Automated processing systems</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-secondary mr-2"></i>
+                            <span>Energy-efficient solutions</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-light rounded-xl p-8 card-hover">
+                    <div class="w-14 h-14 bg-accent rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-chart-bar text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-heading font-semibold text-xl mb-4">Market Analytics</h3>
+                    <p class="text-gray-600 mb-6">Data-driven insights for better decision making and market positioning</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-secondary mr-2"></i>
+                            <span>Price trend analysis</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-secondary mr-2"></i>
+                            <span>Supply chain optimization</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-secondary mr-2"></i>
+                            <span>Demand forecasting</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Stack -->
+    <section id="technology" class="py-16 bg-light">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="font-heading font-bold text-3xl md:text-4xl text-primary mb-4">Technology Stack</h2>
+                <div class="section-divider"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto mt-4">Modern, scalable technology infrastructure for optimal performance</p>
+            </div>
+            
+            <div class="bg-white rounded-2xl p-8 shadow-lg">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="text-center p-6 border rounded-xl">
+                        <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fab fa-wordpress text-blue-600 text-3xl"></i>
+                        </div>
+                        <h3 class="font-heading font-semibold text-lg mb-2">WordPress CMS</h3>
+                        <p class="text-gray-600 text-sm">Flexible content management with custom themes</p>
+                    </div>
+                    
+                    <div class="text-center p-6 border rounded-xl">
+                        <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-shield-alt text-green-600 text-3xl"></i>
+                        </div>
+                        <h3 class="font-heading font-semibold text-lg mb-2">Security Suite</h3>
+                        <p class="text-gray-600 text-sm">Enterprise-grade security plugins and protocols</p>
+                    </div>
+                    
+                    <div class="text-center p-6 border rounded-xl">
+                        <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-search text-purple-600 text-3xl"></i>
+                        </div>
+                        <h3 class="font-heading font-semibold text-lg mb-2">SEO Optimization</h3>
+                        <p class="text-gray-600 text-sm">Advanced SEO tools for maximum visibility</p>
+                    </div>
+                    
+                    <div class="text-center p-6 border rounded-xl">
+                        <div class="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-mobile-alt text-yellow-600 text-3xl"></i>
+                        </div>
+                        <h3 class="font-heading font-semibold text-lg mb-2">Responsive Design</h3>
+                        <p class="text-gray-600 text-sm">Mobile-first approach for all devices</p>
+                    </div>
+                </div>
+                
+                <div class="mt-12">
+                    <h3 class="font-heading font-semibold text-2xl mb-6 text-center">Implementation Timeline</h3>
+                    <div class="relative">
+                        <div class="absolute left-0 right-0 top-1/2 h-0.5 bg-gray-200"></div>
+                        <div class="relative flex justify-between">
+                            <div class="text-center">
+                                <div class="w-8 h-8 bg-primary rounded-full mx-auto mb-2 flex items-center justify-center">
+                                    <span class="text-white font-bold">1</span>
+                                </div>
+                                <p class="font-medium">Planning</p>
+                                <p class="text-sm text-gray-500">2 weeks</p>
+                            </div>
+                            <div class="text-center">
+                                <div class="w-8 h-8 bg-secondary rounded-full mx-auto mb-2 flex items-center justify-center">
+                                    <span class="text-white font-bold">2</span>
+                                </div>
+                                <p class="font-medium">Development</p>
+                                <p class="text-sm text-gray-500">4 weeks</p>
+                            </div>
+                            <div class="text-center">
+                                <div class="w-8 h-8 bg-accent rounded-full mx-auto mb-2 flex items-center justify-center">
+                                    <span class="text-white font-bold">3</span>
+                                </div>
+                                <p class="font-medium">Testing</p>
+                                <p class="text-sm text-gray-500">2 weeks</p>
+                            </div>
+                            <div class="text-center">
+                                <div class="w-8 h-8 bg-dark rounded-full mx-auto mb-2 flex items-center justify-center">
+                                    <span class="text-white font-bold">4</span>
+                                </div>
+                                <p class="font-medium">Launch</p>
+                                <p class="text-sm text-gray-500">1 week</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="font-heading font-bold text-3xl md:text-4xl text-primary mb-4">Contact Us</h2>
+                <div class="section-divider"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto mt-4">Get in touch for partnership opportunities, investment inquiries, or service information</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div>
+                    <div class="bg-light rounded-2xl p-8">
+                        <h3 class="font-heading font-semibold text-2xl mb-6">Send us a Message</h3>
+                        <form id="contactForm" class="space-y-6">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="name" class="block text-gray-700 mb-2">Full Name</label>
+                                    <input type="text" id="name" class="w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary" placeholder="Your name">
+                                </div>
+                                <div>
+                                    <label for="email" class="block text-gray-700 mb-2">Email Address</label>
+                                    <input type="email" id="email" class="w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary" placeholder="your@email.com">
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <label for="subject" class="block text-gray-700 mb-2">Subject</label>
+                                <select id="subject" class="w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary">
+                                    <option value="">Select a topic</option>
+                                    <option value="investment">Investment Inquiry</option>
+                                    <option value="partnership">Partnership Opportunity</option>
+                                    <option value="service">Service Information</option>
+                                    <option value="technical">Technical Support</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            
+                            <div>
+                                <label for="message" class="block text-gray-700 mb-2">Message</label>
+                                <textarea id="message" rows="5" class="w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary" placeholder="Your message..."></textarea>
+                            </div>
+                            
+                            <button type="submit" class="w-full bg-primary text-white font-medium py-3 rounded-lg hover:bg-dark transition-colors">
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+                
+                <div>
+                    <div class="space-y-8">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 w-12 h-12 bg-primary bg-opacity-10 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-map-marker-alt text-primary text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-semibold text-lg mb-2">Office Location</h4>
+                                <p class="text-gray-600">Agricultural Technology Park<br>Plot 245, Green Zone District<br>Agro Business Hub</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 w-12 h-12 bg-secondary bg-opacity-10 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-phone text-secondary text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-semibold text-lg mb-2">Contact Numbers</h4>
+                                <p class="text-gray-600">+234 800 000 0000 (Business)<br>+234 800 111 1111 (Support)<br>Mon-Fri: 8:00 AM - 6:00 PM</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 w-12 h-12 bg-accent bg-opacity-10 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-envelope text-accent text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-semibold text-lg mb-2">Email Addresses</h4>
+                                <p class="text-gray-600">info@arevergreenworld.com<br>invest@arevergreenworld.com<br>support@arevergreenworld.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="pt-8">
+                            <h4 class="font-heading font-semibold text-lg mb-4">Follow Us</h4>
+                            <div class="flex space-x-4">
+                                <a href="javascript:void(0)" class="w-10 h-10 bg-primary rounded-full flex items-center justify-center text-white hover:bg-dark transition-colors">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                                <a href="javascript:void(0)" class="w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center text-white hover:bg-blue-600 transition-colors">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="javascript:void(0)" class="w-10 h-10 bg-green-500 rounded-full flex items-center justify-center text-white hover:bg-green-600 transition-colors">
+                                    <i class="fab fa-whatsapp"></i>
+                                </a>
+                                <a href="javascript:void(0)" class="w-10 h-10 bg-red-500 rounded-full flex items-center justify-center text-white hover:bg-red-600 transition-colors">
+                                    <i class="fab fa-youtube"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center">
+                            <i class="fas fa-leaf text-primary text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-heading font-bold text-xl">AR EVERGREENWORLD</h3>
+                            <p class="text-xs text-gray-300">AGROTEC SOLUTIONS</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300">Innovative agro-technology solutions for sustainable agricultural development and modern farming practices.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-heading font-semibold text-lg mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="javascript:void(0)" onclick="scrollToSection('home')" class="text-gray-300 hover:text-white transition-colors">Home</a></li>
+                        <li><a href="javascript:void(0)" onclick="scrollToSection('about')" class="text-gray-300 hover:text-white transition-colors">Business Profile</a></li>
+                        <li><a href="javascript:void(0)" onclick="scrollToSection('services')" class="text-gray-300 hover:text-white transition-colors">Services</a></li>
+                        <li><a href="javascript:void(0)" onclick="scrollToSection('technology')" class="text-gray-300 hover:text-white transition-colors">Technology</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-heading font-semibold text-lg mb-4">Resources</h4>
+                    <ul class="space-y-2">
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-white transition-colors">Investor Relations</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-white transition-colors">Annual Reports</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-white transition-colors">Sustainability Policy</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-white transition-colors">Career Opportunities</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-heading font-semibold text-lg mb-4">Newsletter</h4>
+                    <p class="text-gray-300 mb-4">Subscribe for updates on agricultural innovations</p>
+                    <div class="flex">
+                        <input type="email" placeholder="Your email" class="flex-grow px-4 py-2 rounded-l-lg text-gray-800">
+                        <button class="bg-primary px-4 py-2 rounded-r-lg hover:bg-secondary transition-colors">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 AR EVERGREENWORLD AGROTEC. All rights reserved. | <a href="javascript:void(0)" class="hover:text-white transition-colors">Privacy Policy</a> | <a href="javascript:void(0)" class="hover:text-white transition-colors">Terms of Service</a></p>
+                <p class="mt-2 text-sm">Professional Website Blueprint • Developer-ready • Investor-friendly</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Define website data
+        const websiteData = {
+            "title": "AR EVERGREENWORLD AGROTEC",
+            "sections": [
+                { "id": "home", "name": "Home" },
+                { "id": "about", "name": "Business Profile" },
+                { "id": "services", "name": "Services" },
+                { "id": "technology", "name": "Technology" },
+                { "id": "contact", "name": "Contact" }
+            ],
+            "contactInfo": {
+                "phone": "+234 800 000 0000",
+                "email": "info@arevergreenworld.com",
+                "address": "Agricultural Technology Park, Plot 245, Green Zone District"
+            }
+        };
+
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const mobileMenu = document.getElementById("mobileMenu");
+            mobileMenu.classList.toggle("hidden");
+        }
+
+        // Smooth scroll to section
+        function scrollToSection(sectionId) {
+            const element = document.getElementById(sectionId);
+            if (element) {
+                window.scrollTo({
+                    top: element.offsetTop - 80,
+                    behavior: "smooth"
+                });
+                // Close mobile menu if open
+                const mobileMenu = document.getElementById("mobileMenu");
+                mobileMenu.classList.add("hidden");
+            }
+        }
+
+        // Contact form submission
+        document.getElementById("contactForm").addEventListener("submit", function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById("name").value;
+            const email = document.getElementById("email").value;
+            const subject = document.getElementById("subject").value;
+            const message = document.getElementById("message").value;
+            
+            if (!name || !email || !subject || !message) {
+                alert("Please fill in all fields");
+                return;
+            }
+            
+            // In a real implementation, this would send data to a server
+            alert("Thank you for your message! We will contact you soon.");
+            document.getElementById("contactForm").reset();
+        });
+
+        // Initialize on load
+        document.addEventListener("DOMContentLoaded", function() {
+            console.log("AR EVERGREENWORLD AGROTEC website loaded");
+        });
+    </script>
+</body>
+</html>
